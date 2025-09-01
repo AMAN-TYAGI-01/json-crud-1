@@ -1,0 +1,35 @@
+{
+    "india":[{
+   "Name":"ROHIT",
+   "AGE":39,
+   "TEAM":"MUMBAI INDIANS",
+   "BATING NUMBER":1
+
+    },
+{
+   "Name":"VIRAT",
+   "AGE":38,
+   "TEAM":"RCB",
+   "BATTING NUMBER":3 
+},
+{
+   "Name":"PANDYA",
+   "AGE":33,
+   "TEAM":"MUMBAI INDIANS",
+   "BATTING NUMBER":6
+},
+{
+    "Name":"RAHUL",
+   "AGE":34,
+   "TEAM":"KXIP",
+   "BATTING NUMBER":1
+},
+{
+    "Name":"BUMRAHA",
+   "AGE":35,
+   "TEAM":"MUMBAI INDIANS",
+   "BATTING NUMBER":10
+}
+
+]
+}
